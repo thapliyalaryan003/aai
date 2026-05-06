@@ -203,7 +203,11 @@ export default function ChatUI({ user }) {
                 {/* Assistant messages have structured content */}
                 {msg.role === 'assistant' && (
                   <>
-                    <p>{typeof msg.content === 'string' ? msg.content : msg.content?.message}</p>
+                    <p>
+                      {typeof msg.content === 'string' 
+                        ? msg.content 
+                        : (msg.content?.message || msg.content?.response || msg.content?.text || JSON.stringify(msg.content))}
+                    </p>
 
                     {msg.content?.foodSuggestion && (
                       <div className="reco-card" role="complementary" aria-label="Food recommendation">
