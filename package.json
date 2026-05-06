@@ -1,0 +1,27 @@
+{
+  "name": "aai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aai - Your AI-powered meal companion that helps you make healthier food choices",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "jest --verbose --passWithNoTests"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.6.0",
+    "@testing-library/react": "^14.2.0",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0"
+  }
+}
